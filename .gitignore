@@ -1,0 +1,53 @@
+# Binaries
+main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Output
+/bin/
+/dist/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test Coverage
+coverage.txt
+coverage.out
+
+# Dependency Directories (if using vendor, though go.mod usually suffices)
+
+# Configuration (Ignore actual config, keep example)
+config.yaml
+.env
+
+# Docker
+docker-compose.override.yml
+
+# Swagger
+# doc/swagger/
+
+# Prompts & personal todo-list
+doc/.my/*
+
+# Trae IDE file
+.traedeploy/

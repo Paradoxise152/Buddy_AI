@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+
+# 环境变量文件
+.env.local
+.env*.local
+
+# 环境变量文件
+.env.local
+.env*.local

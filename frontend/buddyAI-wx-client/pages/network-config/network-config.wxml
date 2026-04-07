@@ -1,0 +1,37 @@
+<view class="network-config-page">
+  <view class="config-header">
+    <view class="icon-wrapper">
+      <view class="wifi-icon">
+        <image src="/static/icons/wifi.png" mode="aspectFit" class="wifi-icon-img"></image>
+      </view>
+    </view>
+    <text class="page-title">Buddy AI 配网</text>
+    <text class="page-subtitle">连接您的设备</text>
+  </view>
+
+  <view class="prerequisites-card">
+    <view class="prerequisite-item">
+      <view class="prerequisite-icon wifi-icon-small">
+        <image src="/static/icons/wifi-small.png" mode="aspectFit" class="icon-img"></image>
+      </view>
+      <text class="prerequisite-text">设备处于配网模式</text>
+    </view>
+    
+    <view class="prerequisite-item">
+      <view class="prerequisite-icon bluetooth-icon">
+        <image src="/static/icons/bluetooth.png" mode="aspectFit" class="icon-img"></image>
+      </view>
+      <text class="prerequisite-text">配网过程中需要打开WiFi、蓝牙和定位功能</text>
+    </view>
+    
+    <view class="prerequisite-item">
+      <view class="prerequisite-icon location-icon">
+        <image src="/static/icons/location.png" mode="aspectFit" class="icon-img"></image>
+      </view>
+      <text class="prerequisite-text">请确认路由器已开启2.4G/5G WiFi接入点</text>
+    </view>
+  </view>
+
+  <button class="btn btn-primary search-btn" bindtap="handleSearch">搜索设备</button>
+</view>
+

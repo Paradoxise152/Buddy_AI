@@ -1,0 +1,55 @@
+server:
+  port: 8080
+  mode: debug
+
+database:
+  host: "127.0.0.1"
+  port: 3306
+  user: "root"
+  password: "password"
+  dbname: "xiaozhi_esp32_server"
+  sslmode: "false"
+
+redis:
+  host: "127.0.0.1"
+  port: 6379
+  password: ""
+  db: 0
+
+logger:
+  level: "info"
+
+jwt:
+  secret: "your_jwt_secret_key"
+  expire: 7200 # Token expiration time in seconds
+  issuer: "asp-api"
+
+security:
+  salt: "your_random_salt_string"
+
+rate_limit:
+  enable: true
+  limit: 100
+  burst: 200
+
+cos:
+  region: "ap-shanghai"
+  bucket: "cn-buddy-ai-1325519451"
+  secret_id: ""
+  secret_key: ""
+  domain: "" # Optional: e.g. https://example.com
+
+llm:
+  endpoint: "https://gptjapaneast.openai.azure.com/"
+  apikey: ""
+  deployment: "gpt-4.1-mini"
+  apiversion: "2024-12-01-preview"
+  daily_limit: 50
+
+upload:
+  agent_avatar_limit_mb: 2
+  agent_emotion_limit_mb: 5
+  user_audio_limit_mb: 20
+  example_audio_limit_mb: 10
+  brand_logo_limit_mb: 2
+  device_model_image_limit_mb: 5

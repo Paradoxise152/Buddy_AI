@@ -1,0 +1,41 @@
+<view class="wifi-select-page">
+  <text class="page-title">选择WiFi网络</text>
+  
+  <view class="section-header">
+    <image src="/static/icons/wifi-small.png" mode="aspectFit" class="wifi-icon-small"></image>
+    <text class="section-title">可用网络</text>
+  </view>
+
+  <view class="wifi-list">
+    <view
+      class="wifi-item {{selectedNetworkId === item.id ? 'selected' : ''}}"
+      wx:for="{{networks}}"
+      wx:key="id"
+      data-network="{{item}}"
+      bindtap="selectNetwork"
+    >
+      <view class="wifi-icon-box {{selectedNetworkId === item.id ? 'selected' : ''}}">
+        <image src="/static/icons/wifi-small.png" mode="aspectFit" class="wifi-icon-img"></image>
+      </view>
+      <view class="wifi-info">
+        <text class="wifi-name">{{item.name}}</text>
+        <text class="wifi-security">{{item.security}}</text>
+      </view>
+      <image
+        wx:if="{{selectedNetworkId === item.id}}"
+        src="/static/icons/check.png"
+        mode="aspectFit"
+        class="check-icon"
+      ></image>
+    </view>
+  </view>
+
+  <button
+    wx:if="{{selectedNetworkId}}"
+    class="btn btn-primary confirm-btn"
+    bindtap="handleConfirm"
+  >
+    确定
+  </button>
+</view>
+

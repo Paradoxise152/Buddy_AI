@@ -1,0 +1,20 @@
+<view class="error-dialog-overlay" catchtap="handleOverlayTap">
+  <view class="error-dialog" catchtap="stopPropagation">
+    <view class="close-btn" catchtap="handleClose">
+      <image src="/static/icons/close.png" mode="aspectFit" class="close-icon"></image>
+    </view>
+    
+    <view class="error-icon">
+      <image src="/static/icons/error.png" mode="aspectFit" class="error-icon-img"></image>
+    </view>
+    
+    <text class="error-title">{{title}}</text>
+    <text class="error-message">{{message}}</text>
+    
+    <view class="error-actions">
+      <button class="btn btn-primary retry-btn" catchtap="handleRetry">重试</button>
+      <button class="btn btn-secondary cancel-btn" catchtap="handleClose">取消</button>
+    </view>
+  </view>
+</view>
+

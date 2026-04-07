@@ -1,0 +1,10 @@
+<view class="device-search-page">
+  <view class="searching-container">
+    <view class="loading-icon">
+      <view class="spinner-circle"></view>
+    </view>
+    <text class="searching-title">正在搜索设备...</text>
+    <text class="searching-subtitle">请稍候</text>
+  </view>
+</view>
+

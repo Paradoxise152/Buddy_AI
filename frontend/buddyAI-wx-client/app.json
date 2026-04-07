@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "pages/network-config/network-config",
+    "pages/device-search/device-search",
+    "pages/device-select/device-select",
+    "pages/wifi-select/wifi-select",
+    "pages/wifi-password/wifi-password",
+    "pages/configuring/configuring",
+    "pages/config-success/config-success"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTitleText": "Buddy AI 配网",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f5f5"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
+

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "选择设备",
+  "usingComponents": {
+    "error-dialog": "/components/error-dialog/error-dialog"
+  }
+}
+

@@ -1,0 +1,97 @@
+.network-config-page {
+  min-height: 100vh;
+  padding: 80rpx 40rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(180deg, #f5f7fa 0%, #ffffff 100%);
+}
+
+.config-header {
+  text-align: center;
+  margin-bottom: 80rpx;
+}
+
+.icon-wrapper {
+  margin-bottom: 48rpx;
+}
+
+.wifi-icon {
+  width: 160rpx;
+  height: 160rpx;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 8rpx 24rpx rgba(102, 126, 234, 0.3);
+}
+
+.wifi-icon-img {
+  width: 96rpx;
+  height: 96rpx;
+}
+
+.page-title {
+  font-size: 56rpx;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 16rpx;
+  display: block;
+}
+
+.page-subtitle {
+  font-size: 32rpx;
+  color: #666;
+  display: block;
+}
+
+.prerequisites-card {
+  background: white;
+  border-radius: 32rpx;
+  padding: 48rpx;
+  width: 100%;
+  max-width: 800rpx;
+  margin-bottom: 64rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.1);
+}
+
+.prerequisite-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 24rpx;
+  margin-bottom: 40rpx;
+}
+
+.prerequisite-item:last-child {
+  margin-bottom: 0;
+}
+
+.prerequisite-icon {
+  width: 48rpx;
+  height: 48rpx;
+  flex-shrink: 0;
+  margin-top: 4rpx;
+}
+
+.icon-img {
+  width: 100%;
+  height: 100%;
+}
+
+.prerequisite-text {
+  font-size: 28rpx;
+  color: #333;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.search-btn {
+  max-width: 800rpx;
+  margin-top: auto;
+  padding: 32rpx;
+  font-size: 32rpx;
+  font-weight: 600;
+}
+

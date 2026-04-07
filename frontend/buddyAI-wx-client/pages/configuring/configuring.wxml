@@ -1,0 +1,10 @@
+<view class="configuring-page">
+  <view class="configuring-container">
+    <view class="loading-icon">
+      <view class="spinner-circle"></view>
+    </view>
+    <text class="configuring-title">正在配置设备...</text>
+    <text class="configuring-subtitle">请稍候，这可能需要几秒钟</text>
+  </view>
+</view>
+

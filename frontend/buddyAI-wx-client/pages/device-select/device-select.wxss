@@ -1,0 +1,127 @@
+.device-select-page {
+  min-height: 100vh;
+  padding: 40rpx;
+  background: #f5f5f5;
+}
+
+.page-title {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 48rpx;
+  display: block;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin-bottom: 32rpx;
+  padding: 0 8rpx;
+}
+
+.signal-icon {
+  width: 40rpx;
+  height: 40rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.device-list {
+  background: white;
+  border-radius: 32rpx;
+  padding: 16rpx;
+  margin-bottom: 48rpx;
+}
+
+.device-item {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  padding: 32rpx;
+  border-radius: 24rpx;
+  transition: background-color 0.2s;
+  position: relative;
+}
+
+.device-item:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.device-item.selected {
+  background-color: #e8f0fe;
+}
+
+.device-icon {
+  width: 80rpx;
+  height: 80rpx;
+  flex-shrink: 0;
+}
+
+.device-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.device-name {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.device-signal {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.check-icon {
+  width: 48rpx;
+  height: 48rpx;
+  flex-shrink: 0;
+}
+
+.empty-state {
+  background: white;
+  border-radius: 32rpx;
+  padding: 96rpx 48rpx;
+  text-align: center;
+  margin-bottom: 48rpx;
+}
+
+.empty-icon {
+  width: 128rpx;
+  height: 128rpx;
+  margin: 0 auto 48rpx;
+}
+
+.empty-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 16rpx;
+  display: block;
+}
+
+.empty-subtitle {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 8rpx;
+  display: block;
+}
+
+.rescan-btn {
+  margin-top: 48rpx;
+  max-width: 600rpx;
+}
+
+.connect-btn {
+  max-width: 100%;
+}
+

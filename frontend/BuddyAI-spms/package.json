@@ -1,0 +1,21 @@
+{
+  "name": "buddyai-spms",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Buddy AI 超级管理系统 - 面向官方开发者的管理后台",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}

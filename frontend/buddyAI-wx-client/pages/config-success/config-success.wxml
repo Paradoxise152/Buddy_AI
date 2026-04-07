@@ -1,0 +1,23 @@
+<view class="config-success-page">
+  <view class="success-container">
+    <view class="success-icon">
+      <image src="/static/icons/success.png" mode="aspectFit" class="success-icon-img"></image>
+    </view>
+    <text class="success-title">配网成功!</text>
+    <text class="success-subtitle">您的设备已成功连接到网络</text>
+
+    <view class="info-card">
+      <view class="info-item">
+        <text class="info-label">设备名称</text>
+        <text class="info-value">{{deviceName}}</text>
+      </view>
+      <view class="info-item">
+        <text class="info-label">WiFi网络</text>
+        <text class="info-value">{{networkName}}</text>
+      </view>
+    </view>
+
+    <button class="btn btn-primary complete-btn" bindtap="handleComplete">完成</button>
+  </view>
+</view>
+

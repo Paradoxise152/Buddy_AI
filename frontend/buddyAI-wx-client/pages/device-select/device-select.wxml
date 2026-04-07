@@ -1,0 +1,58 @@
+<view class="device-select-page">
+  <text class="page-title">选择设备</text>
+  
+  <view class="section-header">
+    <image src="/static/icons/wifi-small.png" mode="aspectFit" class="signal-icon"></image>
+    <text class="section-title">可用设备</text>
+  </view>
+
+  <!-- 无设备状态 -->
+  <view class="empty-state" wx:if="{{isEmpty}}">
+    <image src="/static/icons/empty.png" mode="aspectFit" class="empty-icon"></image>
+    <text class="empty-title">当前无设备可连接</text>
+    <text class="empty-subtitle">请确认设备处于配网模式并重新</text>
+    <text class="empty-subtitle">搜索</text>
+    <button class="btn btn-secondary rescan-btn" bindtap="handleRescan">重新搜索设备</button>
+  </view>
+
+  <!-- 有设备列表 -->
+  <view class="device-list" wx:else>
+    <view
+      class="device-item {{selectedDeviceId === item.id ? 'selected' : ''}}"
+      wx:for="{{devices}}"
+      wx:key="id"
+      data-device="{{item}}"
+      bindtap="selectDevice"
+    >
+      <image src="/static/icons/device.png" mode="aspectFit" class="device-icon"></image>
+      <view class="device-info">
+        <text class="device-name">{{item.name}}</text>
+        <text class="device-signal">信号强度: {{item.signal}}%</text>
+      </view>
+      <image
+        wx:if="{{selectedDeviceId === item.id}}"
+        src="/static/icons/check.png"
+        mode="aspectFit"
+        class="check-icon"
+      ></image>
+    </view>
+  </view>
+
+  <button
+    wx:if="{{!isEmpty && selectedDeviceId}}"
+    class="btn btn-primary connect-btn"
+    bindtap="handleConnect"
+  >
+    连接设备
+  </button>
+
+  <!-- 设备连接失败对话框 -->
+  <error-dialog
+    wx:if="{{showDeviceError}}"
+    title="连接失败"
+    message="无法连接到设备，请确认设备处于配网模式后重试。"
+    bind:close="handleErrorClose"
+    bind:retry="handleDeviceRetry"
+  />
+</view>
+

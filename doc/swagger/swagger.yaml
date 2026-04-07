@@ -1,0 +1,5162 @@
+basePath: /api/v1
+definitions:
+  ASP_internal_api_v1_DTO_admin.AgentTemplateCreateReq:
+    properties:
+      agent_code:
+        type: string
+      agent_name:
+        type: string
+      asr_model_id:
+        type: string
+      chat_history_conf:
+        type: integer
+      description:
+        type: string
+      intent_model_id:
+        type: string
+      lang_code:
+        type: string
+      language:
+        type: string
+      llm_model_id:
+        type: string
+      mem_model_id:
+        type: string
+      sort:
+        type: integer
+      summary_memory:
+        type: string
+      system_prompt:
+        type: string
+      tts_model_id:
+        type: string
+      tts_voice_id:
+        type: string
+      vad_model_id:
+        type: string
+      vllm_model_id:
+        type: string
+    required:
+    - agent_code
+    - agent_name
+    type: object
+  ASP_internal_api_v1_DTO_admin.AgentTemplateResp:
+    properties:
+      agent_code:
+        type: string
+      agent_name:
+        type: string
+      asr_model_id:
+        type: string
+      chat_history_conf:
+        type: integer
+      created_at:
+        type: string
+      creator:
+        type: integer
+      description:
+        type: string
+      id:
+        type: string
+      intent_model_id:
+        type: string
+      lang_code:
+        type: string
+      language:
+        type: string
+      llm_model_id:
+        type: string
+      mem_model_id:
+        type: string
+      sort:
+        type: integer
+      summary_memory:
+        type: string
+      system_prompt:
+        type: string
+      tts_model_id:
+        type: string
+      tts_voice_id:
+        type: string
+      updated_at:
+        type: string
+      updater:
+        type: integer
+      vad_model_id:
+        type: string
+      vllm_model_id:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_admin.AgentTemplateUpdateReq:
+    properties:
+      agent_code:
+        type: string
+      agent_name:
+        type: string
+      asr_model_id:
+        type: string
+      chat_history_conf:
+        type: integer
+      description:
+        type: string
+      intent_model_id:
+        type: string
+      lang_code:
+        type: string
+      language:
+        type: string
+      llm_model_id:
+        type: string
+      mem_model_id:
+        type: string
+      sort:
+        type: integer
+      summary_memory:
+        type: string
+      system_prompt:
+        type: string
+      tts_model_id:
+        type: string
+      tts_voice_id:
+        type: string
+      vad_model_id:
+        type: string
+      vllm_model_id:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_admin_AgentTemplateResp:
+    properties:
+      list:
+        items:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_admin.AgentTemplateResp'
+        type: array
+      meta:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PaginationMeta'
+    type: object
+  ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_manage_AgentTemplateResp:
+    properties:
+      list:
+        items:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_manage.AgentTemplateResp'
+        type: array
+      meta:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PaginationMeta'
+    type: object
+  ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_AgentDetail:
+    properties:
+      list:
+        items:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_response.AgentDetail'
+        type: array
+      meta:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PaginationMeta'
+    type: object
+  ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_AgentSummary:
+    properties:
+      list:
+        items:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_response.AgentSummary'
+        type: array
+      meta:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PaginationMeta'
+    type: object
+  ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_ClientAgentDetail:
+    properties:
+      list:
+        items:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientAgentDetail'
+        type: array
+      meta:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PaginationMeta'
+    type: object
+  ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_DeviceModelResponse:
+    properties:
+      list:
+        items:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_response.DeviceModelResponse'
+        type: array
+      meta:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PaginationMeta'
+    type: object
+  ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_DeviceResponse:
+    properties:
+      list:
+        items:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_response.DeviceResponse'
+        type: array
+      meta:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PaginationMeta'
+    type: object
+  ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_RechargeRecordSummary:
+    properties:
+      list:
+        items:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_response.RechargeRecordSummary'
+        type: array
+      meta:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PaginationMeta'
+    type: object
+  ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_VoiceResponse:
+    properties:
+      list:
+        items:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_response.VoiceResponse'
+        type: array
+      meta:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PaginationMeta'
+    type: object
+  ASP_internal_api_v1_DTO_common.PaginationMeta:
+    properties:
+      page:
+        type: integer
+      page_size:
+        type: integer
+      total:
+        type: integer
+    type: object
+  ASP_internal_api_v1_DTO_common.TestLLMRequest:
+    properties:
+      prompt:
+        type: string
+      system_prompt:
+        type: string
+    required:
+    - prompt
+    - system_prompt
+    type: object
+  ASP_internal_api_v1_DTO_manage.AgentTemplateResp:
+    properties:
+      agent_code:
+        type: string
+      agent_name:
+        type: string
+      asr_model_id:
+        type: string
+      chat_history_conf:
+        type: integer
+      created_at:
+        type: string
+      creator:
+        type: integer
+      description:
+        type: string
+      id:
+        type: string
+      intent_model_id:
+        type: string
+      lang_code:
+        type: string
+      language:
+        type: string
+      llm_model_id:
+        type: string
+      mem_model_id:
+        type: string
+      sort:
+        type: integer
+      summary_memory:
+        type: string
+      system_prompt:
+        type: string
+      tts_model_id:
+        type: string
+      tts_voice_id:
+        type: string
+      updated_at:
+        type: string
+      updater:
+        type: integer
+      vad_model_id:
+        type: string
+      vllm_model_id:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_request.AdminUpdatePasswordRequest:
+    properties:
+      new_password:
+        example: new_password123
+        minLength: 6
+        type: string
+      old_password:
+        example: old_password123
+        type: string
+    required:
+    - new_password
+    - old_password
+    type: object
+  ASP_internal_api_v1_DTO_request.AdminUpdateProfileRequest:
+    properties:
+      email:
+        example: new_email@example.com
+        type: string
+      username:
+        example: new_username
+        type: string
+    required:
+    - email
+    - username
+    type: object
+  ASP_internal_api_v1_DTO_request.AgentCreateRequest:
+    properties:
+      agent_code:
+        type: string
+      agent_name:
+        type: string
+      asr_model_id:
+        type: string
+      avatar_url:
+        type: string
+      chat_history_conf:
+        type: integer
+      emotion:
+        type: string
+      extra:
+        type: string
+      intent_model_id:
+        type: string
+      lang_code:
+        type: string
+      language:
+        type: string
+      llm_model_id:
+        type: string
+      mem_model_id:
+        type: string
+      sort:
+        type: integer
+      summary_memory:
+        type: string
+      system_prompt:
+        type: string
+      tts_model_id:
+        type: string
+      tts_voice_id:
+        type: string
+      vad_model_id:
+        type: string
+      vllm_model_id:
+        type: string
+    required:
+    - agent_code
+    - agent_name
+    type: object
+  ASP_internal_api_v1_DTO_request.AgentUpdateRequest:
+    properties:
+      agent_code:
+        type: string
+      agent_name:
+        type: string
+      asr_model_id:
+        type: string
+      avatar_url:
+        type: string
+      chat_history_conf:
+        type: integer
+      emotion:
+        type: string
+      extra:
+        type: string
+      intent_model_id:
+        type: string
+      lang_code:
+        type: string
+      language:
+        type: string
+      llm_model_id:
+        type: string
+      mem_model_id:
+        type: string
+      sort:
+        type: integer
+      summary_memory:
+        type: string
+      system_prompt:
+        type: string
+      tts_model_id:
+        type: string
+      tts_voice_id:
+        type: string
+      vad_model_id:
+        type: string
+      vllm_model_id:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_request.BrandCreateRequest:
+    properties:
+      brand_description:
+        type: string
+      brand_name:
+        type: string
+      client_id:
+        type: integer
+      icon_url:
+        type: string
+    required:
+    - brand_description
+    - brand_name
+    - client_id
+    type: object
+  ASP_internal_api_v1_DTO_request.BrandUpdateRequest:
+    properties:
+      brand_description:
+        type: string
+      brand_name:
+        type: string
+      icon_url:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientAgentCreateRequest:
+    properties:
+      agent_name:
+        type: string
+      avatar_url:
+        type: string
+      emotion:
+        type: string
+      system_prompt:
+        type: string
+      tts_voice_id:
+        type: string
+    required:
+    - agent_name
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientAgentUpdateRequest:
+    properties:
+      agent_name:
+        type: string
+      avatar_url:
+        type: string
+      emotion:
+        type: string
+      system_prompt:
+        type: string
+      tts_voice_id:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientBenefitCreateRequest:
+    properties:
+      benefit_description:
+        type: string
+      benefit_name:
+        type: string
+      benefit_price:
+        type: integer
+      benefit_quota:
+        type: integer
+      enabled:
+        type: boolean
+    required:
+    - benefit_description
+    - benefit_name
+    - benefit_price
+    - benefit_quota
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientBenefitUpdateRequest:
+    properties:
+      benefit_description:
+        type: string
+      benefit_name:
+        type: string
+      benefit_price:
+        type: integer
+      benefit_quota:
+        type: integer
+      enabled:
+        type: boolean
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientBrandCreateRequest:
+    properties:
+      brand_description:
+        type: string
+      brand_name:
+        type: string
+      icon_url:
+        type: string
+    required:
+    - brand_description
+    - brand_name
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientBrandUpdateRequest:
+    properties:
+      brand_description:
+        type: string
+      brand_name:
+        type: string
+      icon_url:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientCreateRequest:
+    properties:
+      client_email:
+        type: string
+      client_username:
+        type: string
+      plain_password:
+        minLength: 6
+        type: string
+      xiaozhi_user_id:
+        minimum: 1
+        type: integer
+    required:
+    - client_email
+    - client_username
+    - plain_password
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientDeviceModelCreateRequest:
+    properties:
+      board:
+        maxLength: 50
+        type: string
+      brand_id:
+        type: integer
+      client_benefit_id:
+        type: integer
+      default_agent_id:
+        maxLength: 32
+        type: string
+      image_urls:
+        items:
+          type: string
+        type: array
+      name:
+        maxLength: 100
+        type: string
+    required:
+    - brand_id
+    - client_benefit_id
+    - default_agent_id
+    - name
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientDeviceModelUpdateRequest:
+    properties:
+      board:
+        maxLength: 50
+        type: string
+      client_benefit_id:
+        type: integer
+      default_agent_id:
+        maxLength: 32
+        type: string
+      image_urls:
+        items:
+          type: string
+        type: array
+      name:
+        maxLength: 100
+        type: string
+      status:
+        type: boolean
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientLoginRequest:
+    properties:
+      password:
+        type: string
+      username:
+        type: string
+    required:
+    - password
+    - username
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientUpdatePasswordRequest:
+    properties:
+      new_password:
+        example: new_password123
+        minLength: 6
+        type: string
+      old_password:
+        example: old_password123
+        type: string
+    required:
+    - new_password
+    - old_password
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientUpdateProfileRequest:
+    properties:
+      email:
+        example: new_email@example.com
+        type: string
+      username:
+        example: new_username
+        type: string
+    required:
+    - email
+    - username
+    type: object
+  ASP_internal_api_v1_DTO_request.ClientUpdateRequest:
+    properties:
+      client_email:
+        type: string
+      client_username:
+        type: string
+      new_password:
+        minLength: 6
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_request.CreateDeviceRequest:
+    properties:
+      board:
+        example: esp32-s3
+        type: string
+      device_model_id:
+        example: 1
+        type: integer
+      is_activated:
+        example: false
+        type: boolean
+      mac_address:
+        example: "00:11:22:33:44:55"
+        type: string
+      name:
+        example: Living Room Device
+        type: string
+      sn:
+        example: SN12345678
+        type: string
+    required:
+    - board
+    - device_model_id
+    - mac_address
+    - name
+    - sn
+    type: object
+  ASP_internal_api_v1_DTO_request.CreateVoiceRequest:
+    properties:
+      languages:
+        type: string
+      name:
+        type: string
+      preview_audio:
+        type: string
+      reference_audio:
+        type: string
+      reference_text:
+        type: string
+      remark:
+        type: string
+      sort:
+        type: integer
+      status:
+        type: integer
+      tts_model_id:
+        type: string
+      tts_voice:
+        type: string
+      voice_demo:
+        type: string
+    required:
+    - name
+    - tts_model_id
+    - tts_voice
+    type: object
+  ASP_internal_api_v1_DTO_request.DeviceModelCreateRequest:
+    properties:
+      board:
+        type: string
+      brand_id:
+        type: integer
+      client_benefit_id:
+        type: integer
+      default_agent_id:
+        type: string
+      duration:
+        type: integer
+      image_urls:
+        items:
+          type: string
+        type: array
+      name:
+        type: string
+    required:
+    - brand_id
+    - client_benefit_id
+    - default_agent_id
+    - name
+    type: object
+  ASP_internal_api_v1_DTO_request.DeviceModelRechargeRequest:
+    properties:
+      amount:
+        minimum: 0
+        type: integer
+      client_benefit_id:
+        type: integer
+      device_model_id:
+        type: integer
+      duration_days:
+        minimum: 1
+        type: integer
+      remark:
+        type: string
+      transaction_id:
+        type: string
+    required:
+    - client_benefit_id
+    - device_model_id
+    type: object
+  ASP_internal_api_v1_DTO_request.DeviceModelUpdateRequest:
+    properties:
+      board:
+        type: string
+      brand_id:
+        type: integer
+      client_benefit_id:
+        type: integer
+      default_agent_id:
+        type: string
+      image_urls:
+        items:
+          type: string
+        type: array
+      name:
+        type: string
+      status:
+        type: boolean
+    type: object
+  ASP_internal_api_v1_DTO_request.LoginRequest:
+    properties:
+      password:
+        type: string
+      username:
+        type: string
+    required:
+    - password
+    - username
+    type: object
+  ASP_internal_api_v1_DTO_request.RegisterRequest:
+    properties:
+      email:
+        type: string
+      password:
+        minLength: 6
+        type: string
+      username:
+        type: string
+    required:
+    - password
+    - username
+    type: object
+  ASP_internal_api_v1_DTO_request.SetDeviceAgentRequest:
+    properties:
+      agent_id:
+        type: string
+      device_id:
+        type: string
+    required:
+    - agent_id
+    - device_id
+    type: object
+  ASP_internal_api_v1_DTO_request.UpdateDeviceRequest:
+    properties:
+      board:
+        example: esp32-s3
+        type: string
+      device_model_id:
+        example: 1
+        type: integer
+      is_activated:
+        example: false
+        type: boolean
+      name:
+        example: Living Room Device
+        type: string
+      sn:
+        example: SN12345678
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_request.UpdateVoiceRequest:
+    properties:
+      id:
+        type: string
+      languages:
+        type: string
+      name:
+        type: string
+      preview_audio:
+        type: string
+      reference_audio:
+        type: string
+      reference_text:
+        type: string
+      remark:
+        type: string
+      sort:
+        type: integer
+      status:
+        type: integer
+      tts_model_id:
+        type: string
+      tts_voice:
+        type: string
+      voice_demo:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_request.UserBenefitCreateRequest:
+    properties:
+      benefit_description:
+        type: string
+      benefit_name:
+        type: string
+      benefit_price:
+        type: integer
+      benefit_quota:
+        type: integer
+      benefit_valid_days:
+        type: integer
+      enabled:
+        type: boolean
+    required:
+    - benefit_description
+    - benefit_name
+    - benefit_price
+    - benefit_quota
+    - benefit_valid_days
+    type: object
+  ASP_internal_api_v1_DTO_request.UserBenefitUpdateRequest:
+    properties:
+      benefit_description:
+        type: string
+      benefit_name:
+        type: string
+      benefit_price:
+        type: integer
+      benefit_quota:
+        type: integer
+      benefit_valid_days:
+        type: integer
+      enabled:
+        type: boolean
+    type: object
+  ASP_internal_api_v1_DTO_response.AdminUserResponse:
+    properties:
+      email:
+        type: string
+      id:
+        type: integer
+      username:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.AgentDetail:
+    properties:
+      agent_code:
+        type: string
+      agent_name:
+        type: string
+      asr_model_id:
+        type: string
+      audit_status:
+        type: integer
+      avatar_url:
+        type: string
+      chat_history_conf:
+        type: integer
+      created_at:
+        type: string
+      creator:
+        type: integer
+      emotion:
+        type: string
+      extra:
+        type: string
+      id:
+        type: string
+      intent_model_id:
+        type: string
+      lang_code:
+        type: string
+      language:
+        type: string
+      llm_model_id:
+        type: string
+      manufacturer:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ManufacturerInfo'
+      mem_model_id:
+        type: string
+      sort:
+        type: integer
+      summary_memory:
+        type: string
+      system_prompt:
+        type: string
+      tts_model_id:
+        type: string
+      tts_voice_id:
+        type: string
+      updated_at:
+        type: string
+      updater:
+        type: integer
+      user_id:
+        type: integer
+      vad_model_id:
+        type: string
+      vllm_model_id:
+        type: string
+      voice_info:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_response.VoiceInfo'
+    type: object
+  ASP_internal_api_v1_DTO_response.AgentSummary:
+    properties:
+      agent_code:
+        type: string
+      agent_name:
+        type: string
+      avatar_url:
+        type: string
+      id:
+        type: string
+      lang_code:
+        type: string
+      language:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.BrandDetail:
+    properties:
+      brand_description:
+        type: string
+      brand_name:
+        type: string
+      client_id:
+        type: integer
+      created_at:
+        type: string
+      icon_url:
+        type: string
+      id:
+        type: integer
+      updated_at:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.ClientAgentDetail:
+    properties:
+      agent_name:
+        type: string
+      audit_status:
+        type: integer
+      avatar_url:
+        type: string
+      created_at:
+        type: string
+      emotion:
+        type: string
+      id:
+        type: string
+      system_prompt:
+        type: string
+      tts_voice_id:
+        type: string
+      updated_at:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.ClientBenefitDetail:
+    properties:
+      benefit_description:
+        type: string
+      benefit_name:
+        type: string
+      benefit_price:
+        type: integer
+      benefit_quota:
+        type: integer
+      created_at:
+        type: string
+      enabled:
+        type: boolean
+      id:
+        type: integer
+      updated_at:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.ClientBrandResponse:
+    properties:
+      brand_description:
+        type: string
+      brand_name:
+        type: string
+      created_at:
+        type: string
+      device_count:
+        type: integer
+      device_type_count:
+        type: integer
+      icon_url:
+        type: string
+      id:
+        type: integer
+    type: object
+  ASP_internal_api_v1_DTO_response.ClientDetail:
+    properties:
+      client_email:
+        type: string
+      client_username:
+        type: string
+      created_at:
+        type: string
+      device_count:
+        type: integer
+      id:
+        type: integer
+      status:
+        type: integer
+      updated_at:
+        type: string
+      xiaozhi_user_id:
+        type: integer
+    type: object
+  ASP_internal_api_v1_DTO_response.ClientLoginResponse:
+    properties:
+      token:
+        type: string
+      user:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientResponse'
+    type: object
+  ASP_internal_api_v1_DTO_response.ClientProfileResponse:
+    properties:
+      brand_count:
+        type: integer
+      client_email:
+        type: string
+      client_username:
+        type: string
+      device_count:
+        type: integer
+      device_type_count:
+        type: integer
+    type: object
+  ASP_internal_api_v1_DTO_response.ClientResponse:
+    properties:
+      client_email:
+        type: string
+      client_username:
+        type: string
+      created_at:
+        type: string
+      id:
+        type: integer
+      status:
+        type: integer
+    type: object
+  ASP_internal_api_v1_DTO_response.DeviceModelBenefitStatus:
+    properties:
+      benefit_expire_at:
+        type: string
+      client_benefit_id:
+        type: integer
+      device_model_id:
+        type: integer
+      valid:
+        type: boolean
+    type: object
+  ASP_internal_api_v1_DTO_response.DeviceModelResponse:
+    properties:
+      benefit_expire_at:
+        type: string
+      board:
+        type: string
+      brand_id:
+        type: integer
+      brand_name:
+        type: string
+      client_benefit_id:
+        type: integer
+      client_benefit_name:
+        type: string
+      created_at:
+        type: string
+      default_agent_id:
+        type: string
+      default_agent_name:
+        type: string
+      id:
+        type: integer
+      image_urls:
+        items:
+          type: string
+        type: array
+      name:
+        type: string
+      status:
+        type: boolean
+      updated_at:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.DeviceResponse:
+    properties:
+      agent_id:
+        type: string
+      board:
+        type: string
+      created_at:
+        type: string
+      device_model_id:
+        type: integer
+      enabled:
+        type: boolean
+      id:
+        type: string
+      is_activated:
+        type: boolean
+      last_connected_at:
+        type: string
+      mac_address:
+        type: string
+      name:
+        type: string
+      sn:
+        type: string
+      updated_at:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.LoginResponse:
+    properties:
+      token:
+        type: string
+      user:
+        $ref: '#/definitions/ASP_internal_api_v1_DTO_response.AdminUserResponse'
+    type: object
+  ASP_internal_api_v1_DTO_response.LogoutResponse:
+    properties:
+      msg:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.ManufacturerInfo:
+    properties:
+      client_id:
+        type: integer
+      client_name:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.RechargeRecordSummary:
+    properties:
+      amount:
+        type: integer
+      benefit_name:
+        type: string
+      client_benefit_id:
+        type: integer
+      created_at:
+        type: string
+      device_model_id:
+        type: integer
+      duration_days:
+        type: integer
+      id:
+        type: integer
+      operator_id:
+        type: string
+      remark:
+        type: string
+      transaction_id:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.UserBenefitDetail:
+    properties:
+      benefit_description:
+        type: string
+      benefit_name:
+        type: string
+      benefit_price:
+        type: integer
+      benefit_quota:
+        type: integer
+      benefit_valid_days:
+        type: integer
+      created_at:
+        type: string
+      enabled:
+        type: boolean
+      id:
+        type: integer
+      updated_at:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.VoiceInfo:
+    properties:
+      id:
+        type: string
+      name:
+        type: string
+    type: object
+  ASP_internal_api_v1_DTO_response.VoiceResponse:
+    properties:
+      create_date:
+        type: string
+      id:
+        type: string
+      languages:
+        type: string
+      name:
+        type: string
+      preview_audio:
+        type: string
+      reference_audio:
+        type: string
+      reference_text:
+        type: string
+      remark:
+        type: string
+      sort:
+        type: integer
+      status:
+        type: integer
+      tts_model_id:
+        type: string
+      tts_model_name:
+        type: string
+      tts_voice:
+        type: string
+      update_date:
+        type: string
+      voice_demo:
+        type: string
+    type: object
+  ASP_internal_model_common.UploadResponse:
+    properties:
+      key:
+        type: string
+      url:
+        type: string
+    type: object
+host: localhost:8080
+info:
+  contact:
+    email: support@swagger.io
+    name: API Support
+    url: http://www.swagger.io/support
+  description: This is a sample server for ASP.
+  license:
+    name: Apache 2.0
+    url: http://www.apache.org/licenses/LICENSE-2.0.html
+  termsOfService: http://swagger.io/terms/
+  title: ASP API
+  version: "1.0"
+paths:
+  /admin/agent-template/create:
+    post:
+      consumes:
+      - application/json
+      description: Create a new agent template
+      parameters:
+      - description: Template Info
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_admin.AgentTemplateCreateReq'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_admin.AgentTemplateResp'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 创建智能体模板
+      tags:
+      - admin-agent-template
+  /admin/agent-template/delete/{id}:
+    delete:
+      description: Delete an agent template
+      parameters:
+      - description: Template ID
+        in: path
+        name: id
+        required: true
+        type: string
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 删除智能体模板
+      tags:
+      - admin-agent-template
+  /admin/agent-template/detail/{id}:
+    get:
+      description: Get agent template details
+      parameters:
+      - description: Template ID
+        in: path
+        name: id
+        required: true
+        type: string
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_admin.AgentTemplateResp'
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 获取智能体模板详情
+      tags:
+      - admin-agent-template
+  /admin/agent-template/list:
+    get:
+      description: List agent templates with pagination and search
+      parameters:
+      - description: Search keyword
+        in: query
+        name: q
+        type: string
+      - description: Page number
+        in: query
+        name: page
+        type: integer
+      - description: Page size
+        in: query
+        name: page_size
+        type: integer
+      - description: Sort field
+        in: query
+        name: sort
+        type: string
+      - description: Sort descending
+        in: query
+        name: desc
+        type: boolean
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_admin_AgentTemplateResp'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 搜索/列出智能体模板
+      tags:
+      - admin-agent-template
+  /admin/agent-template/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update an existing agent template
+      parameters:
+      - description: Template ID
+        in: path
+        name: id
+        required: true
+        type: string
+      - description: Template Info
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_admin.AgentTemplateUpdateReq'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 更新智能体模板
+      tags:
+      - admin-agent-template
+  /admin/agent/audit/{id}/approve:
+    post:
+      consumes:
+      - application/json
+      description: Approve agent
+      parameters:
+      - description: Agent ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 审核通过
+      tags:
+      - agent
+  /admin/agent/audit/{id}/reject:
+    post:
+      consumes:
+      - application/json
+      description: Reject agent
+      parameters:
+      - description: Agent ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 审核拒绝
+      tags:
+      - agent
+  /admin/agent/audit/list:
+    get:
+      consumes:
+      - application/json
+      description: List agents by audit status
+      parameters:
+      - description: Page index
+        in: query
+        name: page
+        type: integer
+      - description: Page size
+        in: query
+        name: page_size
+        type: integer
+      - description: Audit Status (1:Pending, 2:Approved, 3:Rejected)
+        in: query
+        name: audit_status
+        type: integer
+      - description: Keyword
+        in: query
+        name: q
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_AgentDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 审核列表
+      tags:
+      - agent
+  /admin/agent/create:
+    post:
+      consumes:
+      - application/json
+      description: Create agent
+      parameters:
+      - description: Agent Create Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.AgentCreateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.AgentDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 创建智能体
+      tags:
+      - agent
+  /admin/agent/delete/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Delete agent by ID
+      parameters:
+      - description: Agent ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 删除智能体
+      tags:
+      - agent
+  /admin/agent/detail/{id}:
+    get:
+      consumes:
+      - application/json
+      description: Get agent detail by ID
+      parameters:
+      - description: Agent ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.AgentDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 智能体详情
+      tags:
+      - agent
+  /admin/agent/list:
+    get:
+      consumes:
+      - application/json
+      description: List agents with pagination
+      parameters:
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      - description: Sort field
+        in: query
+        name: sort
+        type: string
+      - description: Sort desc
+        in: query
+        name: desc
+        type: boolean
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 智能体列表
+      tags:
+      - agent
+  /admin/agent/list/client/{client_id}:
+    get:
+      consumes:
+      - application/json
+      description: List agents by client ID with pagination
+      parameters:
+      - description: Client ID
+        in: path
+        name: client_id
+        required: true
+        type: integer
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_AgentSummary'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 根据客户列出智能体
+      tags:
+      - agent
+  /admin/agent/search:
+    get:
+      consumes:
+      - application/json
+      description: Search agents by name with pagination
+      parameters:
+      - description: Keyword (agent name)
+        in: query
+        name: q
+        required: true
+        type: string
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 按名称搜索智能体
+      tags:
+      - agent
+  /admin/agent/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update agent info by ID
+      parameters:
+      - description: Agent ID
+        in: path
+        name: id
+        required: true
+        type: string
+      - description: Agent Update Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.AgentUpdateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 智能体管理 - 更新智能体信息
+      tags:
+      - agent
+  /admin/benefit/device-model/recharge:
+    post:
+      consumes:
+      - application/json
+      description: Recharge benefit for device model. operator_id will be automatically
+        filled from JWT token.
+      parameters:
+      - description: Recharge Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.DeviceModelRechargeRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.RechargeRecordSummary'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 为设备充值权益
+      tags:
+      - benefit
+  /admin/benefit/device-model/recharge-records:
+    get:
+      consumes:
+      - application/json
+      description: List recharge records for device model with pagination
+      parameters:
+      - description: Device Model ID
+        in: query
+        name: device_model_id
+        required: true
+        type: integer
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_RechargeRecordSummary'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 查询设备充值记录
+      tags:
+      - benefit
+  /admin/benefit/device-model/validity/{id}:
+    get:
+      consumes:
+      - application/json
+      description: Check device model benefit validity
+      parameters:
+      - description: Device Model ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.DeviceModelBenefitStatus'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 检查设备权益有效性
+      tags:
+      - benefit
+  /admin/brand/create:
+    post:
+      consumes:
+      - application/json
+      description: Create brand for client
+      parameters:
+      - description: Brand Create Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.BrandCreateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.BrandDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 品牌管理 - 创建品牌
+      tags:
+      - brand
+  /admin/brand/delete/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Soft delete brand by ID
+      parameters:
+      - description: Brand ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 品牌管理 - 删除品牌
+      tags:
+      - brand
+  /admin/brand/detail/{id}:
+    get:
+      consumes:
+      - application/json
+      description: Get brand detail by ID
+      parameters:
+      - description: Brand ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.BrandDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 品牌管理 - 品牌详情
+      tags:
+      - brand
+  /admin/brand/list:
+    get:
+      consumes:
+      - application/json
+      description: List brands with pagination
+      parameters:
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 品牌管理 - 品牌列表
+      tags:
+      - brand
+  /admin/brand/list-by-client:
+    get:
+      consumes:
+      - application/json
+      description: List brands by client ID with pagination
+      parameters:
+      - description: Client ID
+        in: query
+        name: client_id
+        required: true
+        type: integer
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 品牌管理 - 根据客户ID列出品牌
+      tags:
+      - brand
+  /admin/brand/search:
+    get:
+      consumes:
+      - application/json
+      description: Search brands by name with pagination
+      parameters:
+      - description: Keyword (brand name)
+        in: query
+        name: q
+        required: true
+        type: string
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 品牌管理 - 按名称搜索品牌
+      tags:
+      - brand
+  /admin/brand/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update brand name/description/icon by ID
+      parameters:
+      - description: Brand ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Brand Update Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.BrandUpdateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 品牌管理 - 更新品牌信息
+      tags:
+      - brand
+  /admin/client-benefit/create:
+    post:
+      consumes:
+      - application/json
+      description: Create client benefit template
+      parameters:
+      - description: Client Benefit Create Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientBenefitCreateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientBenefitDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 创建客户权益
+      tags:
+      - benefit
+  /admin/client-benefit/delete/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Soft delete client benefit by ID
+      parameters:
+      - description: Client Benefit ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 删除客户权益
+      tags:
+      - benefit
+  /admin/client-benefit/detail/{id}:
+    get:
+      consumes:
+      - application/json
+      description: Get client benefit detail by ID
+      parameters:
+      - description: Client Benefit ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientBenefitDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 客户权益详情
+      tags:
+      - benefit
+  /admin/client-benefit/list:
+    get:
+      consumes:
+      - application/json
+      description: List client benefits with pagination
+      parameters:
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 客户权益列表
+      tags:
+      - benefit
+  /admin/client-benefit/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update client benefit fields by ID
+      parameters:
+      - description: Client Benefit ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Client Benefit Update Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientBenefitUpdateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 更新客户权益
+      tags:
+      - benefit
+  /admin/client/create:
+    post:
+      consumes:
+      - application/json
+      description: Create client with username, email, password and default benefit
+      parameters:
+      - description: Client Create Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientCreateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户管理 - 创建客户
+      tags:
+      - client
+  /admin/client/delete/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Soft delete client by ID
+      parameters:
+      - description: Client ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户管理 - 删除客户
+      tags:
+      - client
+  /admin/client/detail/{id}:
+    get:
+      consumes:
+      - application/json
+      description: Get client detail by ID
+      parameters:
+      - description: Client ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户管理 - 客户详情
+      tags:
+      - client
+  /admin/client/disable/{id}:
+    post:
+      consumes:
+      - application/json
+      description: Disable client by ID
+      parameters:
+      - description: Client ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户管理 - 禁用客户
+      tags:
+      - client
+  /admin/client/enable/{id}:
+    post:
+      consumes:
+      - application/json
+      description: Enable client by ID
+      parameters:
+      - description: Client ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户管理 - 启用客户
+      tags:
+      - client
+  /admin/client/list:
+    get:
+      consumes:
+      - application/json
+      description: List clients with pagination
+      parameters:
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      - description: Sort field
+        in: query
+        name: sort
+        type: string
+      - description: Sort desc
+        in: query
+        name: desc
+        type: boolean
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户管理 - 客户列表
+      tags:
+      - client
+  /admin/client/search:
+    get:
+      consumes:
+      - application/json
+      description: Search clients by name with pagination
+      parameters:
+      - description: Keyword (client name)
+        in: query
+        name: q
+        required: true
+        type: string
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      - description: Sort field
+        in: query
+        name: sort
+        type: string
+      - description: Sort desc
+        in: query
+        name: desc
+        type: boolean
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户管理 - 按名称搜索客户
+      tags:
+      - client
+  /admin/client/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update client username/email/password/benefit/membership by ID
+      parameters:
+      - description: Client ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Client Update Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientUpdateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户管理 - 更新客户信息
+      tags:
+      - client
+  /admin/device-model/create:
+    post:
+      consumes:
+      - application/json
+      description: Create device model
+      parameters:
+      - description: Create Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.DeviceModelCreateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 创建设备类型
+      tags:
+      - admin_device_model
+  /admin/device-model/delete/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Delete device model
+      parameters:
+      - description: ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 删除设备类型
+      tags:
+      - admin_device_model
+  /admin/device-model/detail/{id}:
+    get:
+      consumes:
+      - application/json
+      description: Get device model detail
+      parameters:
+      - description: ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.DeviceModelResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 查询设备类型详情
+      tags:
+      - admin_device_model
+  /admin/device-model/list:
+    get:
+      consumes:
+      - application/json
+      description: List device models with filters (Brand, Client)
+      parameters:
+      - in: query
+        name: brand_id
+        type: integer
+      - in: query
+        name: client_id
+        type: integer
+      - in: query
+        name: desc
+        type: boolean
+      - in: query
+        minimum: 1
+        name: page
+        type: integer
+      - in: query
+        maximum: 100
+        minimum: 1
+        name: page_size
+        type: integer
+      - in: query
+        name: q
+        type: string
+      - in: query
+        name: sort
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_DeviceModelResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 查询设备类型列表
+      tags:
+      - admin_device_model
+  /admin/device-model/list-by-brand:
+    get:
+      consumes:
+      - application/json
+      description: List device models by brand
+      parameters:
+      - in: query
+        name: brand_id
+        required: true
+        type: integer
+      - in: query
+        name: desc
+        type: boolean
+      - in: query
+        minimum: 1
+        name: page
+        type: integer
+      - in: query
+        maximum: 100
+        minimum: 1
+        name: page_size
+        type: integer
+      - in: query
+        name: q
+        type: string
+      - in: query
+        name: sort
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_DeviceModelResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 查询指定品牌的设备类型列表
+      tags:
+      - admin_device_model
+  /admin/device-model/list-by-client:
+    get:
+      consumes:
+      - application/json
+      description: List device models by client
+      parameters:
+      - in: query
+        name: client_id
+        required: true
+        type: integer
+      - in: query
+        name: desc
+        type: boolean
+      - in: query
+        minimum: 1
+        name: page
+        type: integer
+      - in: query
+        maximum: 100
+        minimum: 1
+        name: page_size
+        type: integer
+      - in: query
+        name: q
+        type: string
+      - in: query
+        name: sort
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_DeviceModelResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 查询指定客户的设备类型列表
+      tags:
+      - admin_device_model
+  /admin/device-model/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update device model
+      parameters:
+      - description: ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Update Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.DeviceModelUpdateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 修改设备类型
+      tags:
+      - admin_device_model
+  /admin/device/activate/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Activate device by ID
+      parameters:
+      - description: Device ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 激活设备
+      tags:
+      - device
+  /admin/device/activate/mac/{mac}:
+    put:
+      consumes:
+      - application/json
+      description: Activate device by MAC
+      parameters:
+      - description: Device MAC
+        in: path
+        name: mac
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 激活设备(MAC)
+      tags:
+      - device
+  /admin/device/activate/sn/{sn}:
+    put:
+      consumes:
+      - application/json
+      description: Activate device by SN
+      parameters:
+      - description: Device SN
+        in: path
+        name: sn
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 激活设备(SN)
+      tags:
+      - device
+  /admin/device/create:
+    post:
+      consumes:
+      - application/json
+      description: Create a new device
+      parameters:
+      - description: Create Device Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.CreateDeviceRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 创建设备
+      tags:
+      - device
+  /admin/device/disable/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Disable device by ID
+      parameters:
+      - description: Device ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 禁用设备
+      tags:
+      - device
+  /admin/device/disable/mac/{mac}:
+    put:
+      consumes:
+      - application/json
+      description: Disable device by MAC
+      parameters:
+      - description: Device MAC
+        in: path
+        name: mac
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 禁用设备(MAC)
+      tags:
+      - device
+  /admin/device/disable/sn/{sn}:
+    put:
+      consumes:
+      - application/json
+      description: Disable device by SN
+      parameters:
+      - description: Device SN
+        in: path
+        name: sn
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 禁用设备(SN)
+      tags:
+      - device
+  /admin/device/enable/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Enable device by ID
+      parameters:
+      - description: Device ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 启用设备
+      tags:
+      - device
+  /admin/device/enable/mac/{mac}:
+    put:
+      consumes:
+      - application/json
+      description: Enable device by MAC
+      parameters:
+      - description: Device MAC
+        in: path
+        name: mac
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 启用设备(MAC)
+      tags:
+      - device
+  /admin/device/enable/sn/{sn}:
+    put:
+      consumes:
+      - application/json
+      description: Enable device by SN
+      parameters:
+      - description: Device SN
+        in: path
+        name: sn
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 启用设备(SN)
+      tags:
+      - device
+  /admin/device/list:
+    get:
+      consumes:
+      - application/json
+      description: List devices with pagination and search
+      parameters:
+      - description: Page index
+        in: query
+        name: page
+        type: integer
+      - description: Page size
+        in: query
+        name: page_size
+        type: integer
+      - description: Sort field
+        in: query
+        name: sort
+        type: string
+      - description: Sort descending
+        in: query
+        name: desc
+        type: boolean
+      - description: Device Model ID
+        in: query
+        name: device_model_id
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_DeviceResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 设备列表
+      tags:
+      - device
+  /admin/device/mac/{mac}:
+    get:
+      consumes:
+      - application/json
+      description: Get device by MAC address
+      parameters:
+      - description: MAC Address
+        in: path
+        name: mac
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.DeviceResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 按MAC查询
+      tags:
+      - device
+  /admin/device/sn/{sn}:
+    get:
+      consumes:
+      - application/json
+      description: Get device by Serial Number
+      parameters:
+      - description: Serial Number
+        in: path
+        name: sn
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.DeviceResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 按SN查询
+      tags:
+      - device
+  /admin/device/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update device details
+      parameters:
+      - description: Device ID
+        in: path
+        name: id
+        required: true
+        type: string
+      - description: Update Device Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.UpdateDeviceRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 设备管理 - 更新设备
+      tags:
+      - device
+  /admin/login:
+    post:
+      consumes:
+      - application/json
+      description: Login with username and password to get JWT token
+      parameters:
+      - description: Login Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.LoginRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.LoginResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 登录
+      tags:
+      - admin
+  /admin/logout:
+    post:
+      consumes:
+      - application/json
+      description: Logout current admin user and revoke current JWT token
+      parameters:
+      - description: Bearer {token}
+        in: header
+        name: Authorization
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.LogoutResponse'
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 登出
+      tags:
+      - admin
+  /admin/profile:
+    put:
+      consumes:
+      - application/json
+      description: Update admin username and email
+      parameters:
+      - description: Update Profile Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.AdminUpdateProfileRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 更新个人信息
+      tags:
+      - admin
+  /admin/profile/password:
+    put:
+      consumes:
+      - application/json
+      description: Update password and logout (revoke token)
+      parameters:
+      - description: Update Password Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.AdminUpdatePasswordRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 更新密码
+      tags:
+      - admin
+  /admin/register:
+    post:
+      consumes:
+      - application/json
+      description: Register a new admin user with username, password and email
+      parameters:
+      - description: Register Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.RegisterRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 管理员 - 注册
+      tags:
+      - admin
+  /admin/user-benefit/create:
+    post:
+      consumes:
+      - application/json
+      description: Create user benefit template
+      parameters:
+      - description: User Benefit Create Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.UserBenefitCreateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.UserBenefitDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 创建用户权益
+      tags:
+      - benefit
+  /admin/user-benefit/delete/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Soft delete user benefit by ID
+      parameters:
+      - description: User Benefit ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 删除用户权益
+      tags:
+      - benefit
+  /admin/user-benefit/detail/{id}:
+    get:
+      consumes:
+      - application/json
+      description: Get user benefit detail by ID
+      parameters:
+      - description: User Benefit ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.UserBenefitDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 用户权益详情
+      tags:
+      - benefit
+  /admin/user-benefit/list:
+    get:
+      consumes:
+      - application/json
+      description: List user benefits with pagination
+      parameters:
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 用户权益列表
+      tags:
+      - benefit
+  /admin/user-benefit/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update user benefit fields by ID
+      parameters:
+      - description: User Benefit ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: User Benefit Update Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.UserBenefitUpdateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 权益管理 - 更新用户权益
+      tags:
+      - benefit
+  /common/test/llm:
+    post:
+      consumes:
+      - application/json
+      description: LLM chat completion with system and user prompts (Non-streaming)
+      parameters:
+      - description: System Prompt and User Prompt
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_common.TestLLMRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Chat Completion (Non-streaming)
+      tags:
+      - Common
+  /common/test/llm/stream:
+    post:
+      consumes:
+      - application/json
+      description: LLM chat completion with system and user prompts (Streaming)
+      parameters:
+      - description: System Prompt and User Prompt
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_common.TestLLMRequest'
+      produces:
+      - text/event-stream
+      responses:
+        "200":
+          description: OK
+          schema:
+            type: string
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Chat Completion (Streaming)
+      tags:
+      - Common
+  /common/upload:
+    post:
+      consumes:
+      - multipart/form-data
+      description: |-
+        通用文件上传接口，基于业务类型上传至腾讯云 COS。
+        支持的业务类型 (biz_type):
+        - agent_avatar: 智能体头像 (限制: 2MB, jpg/png)
+        - agent_emotion: 智能体表情包 (限制: 5MB, jpg/png)
+        - user_audio: 用户语音 (限制: 20MB, mp3/wav/m4a)
+        - example_audio: 示例文频 (限制: 10MB, mp3/wav, 仅管理员)
+        - brand_logo: 品牌Logo (限制: 2MB, jpg/png, 管理员/客户可用)
+        - device_model_image: 设备类型样例图 (限制: 5MB, jpg/png, 管理员/客户可用)
+      parameters:
+      - description: 要上传的文件
+        in: formData
+        name: file
+        required: true
+        type: file
+      - description: '业务类型: agent_avatar, agent_emotion, user_audio, example_audio'
+        in: formData
+        name: biz_type
+        required: true
+        type: string
+      - description: 关联ID (可选)。目前仅作为元数据传递，实际存储路径已改为基于当前登录用户ID生成，不再依赖此字段，但建议保留以备未来扩展。
+        in: formData
+        name: ref_id
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: 上传成功
+          schema:
+            $ref: '#/definitions/ASP_internal_model_common.UploadResponse'
+        "400":
+          description: 参数错误或文件校验失败
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: 未授权
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: 服务器内部错误
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 上传文件
+      tags:
+      - Common
+  /manage/agent-template/detail/{id}:
+    get:
+      description: Get agent template details
+      parameters:
+      - description: Template ID
+        in: path
+        name: id
+        required: true
+        type: string
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_manage.AgentTemplateResp'
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 获取智能体模板详情
+      tags:
+      - manage-agent-template
+  /manage/agent-template/list:
+    get:
+      description: List agent templates with pagination and search
+      parameters:
+      - description: Search keyword
+        in: query
+        name: q
+        type: string
+      - description: Page number
+        in: query
+        name: page
+        type: integer
+      - description: Page size
+        in: query
+        name: page_size
+        type: integer
+      - description: Sort field
+        in: query
+        name: sort
+        type: string
+      - description: Sort descending
+        in: query
+        name: desc
+        type: boolean
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_manage_AgentTemplateResp'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 搜索/列出智能体模板
+      tags:
+      - manage-agent-template
+  /manage/agent/create:
+    post:
+      consumes:
+      - application/json
+      description: Create a new agent (only name, prompt, voice)
+      parameters:
+      - description: Create Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientAgentCreateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientAgentDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Agent管理 - 创建 Agent
+      tags:
+      - client-agent
+  /manage/agent/delete/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Delete agent by ID
+      parameters:
+      - description: Agent ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Agent管理 - 删除 Agent
+      tags:
+      - client-agent
+  /manage/agent/list:
+    get:
+      consumes:
+      - application/json
+      description: List agents created by client with optional search
+      parameters:
+      - description: Search keyword (agent name)
+        in: query
+        name: q
+        type: string
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      - description: Sort field
+        in: query
+        name: sort
+        type: string
+      - description: Sort desc
+        in: query
+        name: desc
+        type: boolean
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_ClientAgentDetail'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Agent管理 - 列出/搜索 Agent
+      tags:
+      - client-agent
+  /manage/agent/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update agent (name, prompt, voice)
+      parameters:
+      - description: Agent ID
+        in: path
+        name: id
+        required: true
+        type: string
+      - description: Update Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientAgentUpdateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Agent管理 - 更新 Agent
+      tags:
+      - client-agent
+  /manage/client/brand:
+    get:
+      consumes:
+      - application/json
+      description: 列出品牌列表（包含设备数量）
+      parameters:
+      - in: query
+        name: desc
+        type: boolean
+      - in: query
+        minimum: 1
+        name: page
+        type: integer
+      - in: query
+        maximum: 100
+        minimum: 1
+        name: page_size
+        type: integer
+      - in: query
+        name: sort
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 列出品牌
+      tags:
+      - client_brand
+    post:
+      consumes:
+      - application/json
+      description: 为当前登录客户创建新品牌
+      parameters:
+      - description: 创建品牌请求参数
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientBrandCreateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 创建品牌
+      tags:
+      - client_brand
+  /manage/client/brand/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: 删除品牌（必须属于当前客户）
+      parameters:
+      - description: 品牌ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 删除品牌
+      tags:
+      - client_brand
+    get:
+      consumes:
+      - application/json
+      description: 获取品牌详情（必须属于当前客户）
+      parameters:
+      - description: 品牌ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientBrandResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 获取品牌详情
+      tags:
+      - client_brand
+    put:
+      consumes:
+      - application/json
+      description: 更新品牌信息（必须属于当前客户）
+      parameters:
+      - description: 品牌ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: 更新品牌请求参数
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientBrandUpdateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 更新品牌
+      tags:
+      - client_brand
+  /manage/client/brand/search:
+    get:
+      consumes:
+      - application/json
+      description: 按名称搜索品牌
+      parameters:
+      - in: query
+        name: desc
+        type: boolean
+      - in: query
+        minimum: 1
+        name: page
+        type: integer
+      - in: query
+        maximum: 100
+        minimum: 1
+        name: page_size
+        type: integer
+      - in: query
+        name: q
+        type: string
+      - in: query
+        name: sort
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 搜索品牌
+      tags:
+      - client_brand
+  /manage/client/device-model/brand/{brand_id}:
+    get:
+      consumes:
+      - application/json
+      description: 按品牌ID列出设备类型（品牌必须属于当前客户）
+      parameters:
+      - description: 品牌ID
+        in: path
+        name: brand_id
+        required: true
+        type: integer
+      - description: 页码
+        in: query
+        name: page
+        type: integer
+      - description: 每页数量
+        in: query
+        name: page_size
+        type: integer
+      - description: 排序字段
+        in: query
+        name: sort
+        type: string
+      - description: 是否倒序
+        in: query
+        name: desc
+        type: boolean
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_DeviceModelResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 按品牌列出设备类型
+      tags:
+      - client_device_model
+  /manage/client/device-model/create:
+    post:
+      consumes:
+      - application/json
+      description: 创建设备类型（必须属于客户的品牌）
+      parameters:
+      - description: 创建设备类型请求参数
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientDeviceModelCreateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 创建设备类型
+      tags:
+      - client_device_model
+  /manage/client/device-model/delete/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: 删除设备类型（必须属于当前客户，且未被设备使用）
+      parameters:
+      - description: 设备类型ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 删除设备类型
+      tags:
+      - client_device_model
+  /manage/client/device-model/detail/{id}:
+    get:
+      consumes:
+      - application/json
+      description: 获取设备类型详情（必须属于当前客户）
+      parameters:
+      - description: 设备类型ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.DeviceModelResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 获取设备类型详情
+      tags:
+      - client_device_model
+  /manage/client/device-model/list:
+    get:
+      consumes:
+      - application/json
+      description: 在客户的品牌下搜索设备类型
+      parameters:
+      - in: query
+        name: desc
+        type: boolean
+      - in: query
+        minimum: 1
+        name: page
+        type: integer
+      - in: query
+        maximum: 100
+        minimum: 1
+        name: page_size
+        type: integer
+      - in: query
+        name: q
+        type: string
+      - in: query
+        name: sort
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_DeviceModelResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 搜索设备类型
+      tags:
+      - client_device_model
+  /manage/client/device-model/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: 更新设备类型信息（必须属于当前客户）
+      parameters:
+      - description: 设备类型ID
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: 更新设备类型请求参数
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientDeviceModelUpdateRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 更新设备类型
+      tags:
+      - client_device_model
+  /manage/client/device/create:
+    post:
+      consumes:
+      - application/json
+      description: 为当前客户创建新设备
+      parameters:
+      - description: 创建设备请求参数
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.CreateDeviceRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 创建设备
+      tags:
+      - client_device
+  /manage/client/device/disable/{id}:
+    put:
+      consumes:
+      - application/json
+      description: 通过ID禁用设备
+      parameters:
+      - description: 设备ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 禁用设备
+      tags:
+      - client_device
+  /manage/client/device/enable/{id}:
+    put:
+      consumes:
+      - application/json
+      description: 通过ID启用设备
+      parameters:
+      - description: 设备ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 启用设备
+      tags:
+      - client_device
+  /manage/client/device/list:
+    get:
+      consumes:
+      - application/json
+      description: 获取当前客户名下的设备列表
+      parameters:
+      - description: 页码
+        in: query
+        name: page
+        type: integer
+      - description: 每页数量
+        in: query
+        name: page_size
+        type: integer
+      - description: 排序字段
+        in: query
+        name: sort
+        type: string
+      - description: 是否倒序
+        in: query
+        name: desc
+        type: boolean
+      - description: 设备型号ID
+        in: query
+        name: device_model_id
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_DeviceResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 获取设备列表
+      tags:
+      - client_device
+  /manage/client/device/set-agent:
+    post:
+      consumes:
+      - application/json
+      description: 为设备设置关联的智能体
+      parameters:
+      - description: 设置智能体请求参数
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.SetDeviceAgentRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 设置设备智能体
+      tags:
+      - client_device
+  /manage/client/device/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: 更新设备信息
+      parameters:
+      - description: 设备ID
+        in: path
+        name: id
+        required: true
+        type: string
+      - description: 更新设备请求参数
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.UpdateDeviceRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 更新设备
+      tags:
+      - client_device
+  /manage/client/llm/chat:
+    post:
+      consumes:
+      - application/json
+      description: LLM chat completion for clients with rate limiting (Non-streaming)
+      parameters:
+      - description: System Prompt and User Prompt
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_common.TestLLMRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "429":
+          description: Too Many Requests
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Client Chat Completion (Non-streaming)
+      tags:
+      - Client
+  /manage/client/llm/stream:
+    post:
+      consumes:
+      - application/json
+      description: LLM chat completion for clients with rate limiting (Streaming)
+      parameters:
+      - description: System Prompt and User Prompt
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_common.TestLLMRequest'
+      produces:
+      - text/event-stream
+      responses:
+        "200":
+          description: OK
+          schema:
+            type: string
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "429":
+          description: Too Many Requests
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Client Chat Completion (Streaming)
+      tags:
+      - Client
+  /manage/client/login:
+    post:
+      consumes:
+      - application/json
+      description: Login with username and password to get JWT token
+      parameters:
+      - description: Login Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientLoginRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientLoginResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 登录
+      tags:
+      - client_auth
+  /manage/client/logout:
+    post:
+      consumes:
+      - application/json
+      description: Logout current client and revoke current JWT token
+      parameters:
+      - description: Bearer {token}
+        in: header
+        name: Authorization
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 登出
+      tags:
+      - client_auth
+  /manage/client/password:
+    put:
+      consumes:
+      - application/json
+      description: Update password and logout (revoke token)
+      parameters:
+      - description: Update Password Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientUpdatePasswordRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 更新密码
+      tags:
+      - client_profile
+  /manage/client/profile:
+    get:
+      consumes:
+      - application/json
+      description: Get client profile including stats and benefit info
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.ClientProfileResponse'
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 获取个人信息
+      tags:
+      - client_profile
+    put:
+      consumes:
+      - application/json
+      description: Update client username and email
+      parameters:
+      - description: Update Profile Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.ClientUpdateProfileRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 客户 - 更新个人信息
+      tags:
+      - client_profile
+  /manage/client/voice/detail/{id}:
+    get:
+      consumes:
+      - application/json
+      description: Client获取语音模型详情
+      parameters:
+      - description: Voice ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.VoiceResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 获取语音模型详情
+      tags:
+      - client_voice
+  /manage/client/voice/list:
+    get:
+      consumes:
+      - application/json
+      description: Client查询语音模型列表，支持分页
+      parameters:
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      - description: Sort field
+        in: query
+        name: sort
+        type: string
+      - description: Is descending
+        in: query
+        name: desc
+        type: boolean
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_VoiceResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 获取语音模型列表
+      tags:
+      - client_voice
+  /manage/client/voice/search:
+    get:
+      consumes:
+      - application/json
+      description: Client搜索语音模型（名称或备注）
+      parameters:
+      - description: Keyword
+        in: query
+        name: q
+        required: true
+        type: string
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      - description: Sort field
+        in: query
+        name: sort
+        type: string
+      - description: Is descending
+        in: query
+        name: desc
+        type: boolean
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_common.PageResult-ASP_internal_api_v1_DTO_response_VoiceResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 搜索语音模型
+      tags:
+      - client_voice
+  /manage/voice/create:
+    post:
+      consumes:
+      - application/json
+      description: Create TTS voice bound to TTS model
+      parameters:
+      - description: Create Voice Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.CreateVoiceRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.VoiceResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 音色管理 - 创建音色
+      tags:
+      - voice
+  /manage/voice/delete/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Delete TTS voice by ID
+      parameters:
+      - description: Voice ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 音色管理 - 删除音色
+      tags:
+      - voice
+  /manage/voice/detail/{id}:
+    get:
+      consumes:
+      - application/json
+      description: Get TTS voice detail by ID
+      parameters:
+      - description: Voice ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/ASP_internal_api_v1_DTO_response.VoiceResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 音色管理 - 音色详情
+      tags:
+      - voice
+  /manage/voice/disable/{id}:
+    post:
+      consumes:
+      - application/json
+      description: Disable TTS voice by ID
+      parameters:
+      - description: Voice ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 音色管理 - 禁用音色
+      tags:
+      - voice
+  /manage/voice/enable/{id}:
+    post:
+      consumes:
+      - application/json
+      description: Enable TTS voice by ID
+      parameters:
+      - description: Voice ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 音色管理 - 启用音色
+      tags:
+      - voice
+  /manage/voice/list:
+    get:
+      consumes:
+      - application/json
+      description: List TTS voices with pagination
+      parameters:
+      - description: TTS Model ID
+        in: query
+        name: tts_model_id
+        type: string
+      - description: Page index (start from 1)
+        in: query
+        name: page
+        type: integer
+      - description: Page size (1-100)
+        in: query
+        name: page_size
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 音色管理 - 音色列表
+      tags:
+      - voice
+  /manage/voice/update/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Update TTS voice fields by ID
+      parameters:
+      - description: Voice ID
+        in: path
+        name: id
+        required: true
+        type: string
+      - description: Update Voice Request
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/ASP_internal_api_v1_DTO_request.UpdateVoiceRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: 音色管理 - 更新音色
+      tags:
+      - voice
+swagger: "2.0"
